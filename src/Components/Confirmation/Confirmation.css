@@ -1,0 +1,83 @@
+.main {
+  text-align: center;
+  margin-top: 80px;
+  padding: 30px;
+  height: 80vh;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.confirmation-container {
+    height: 350px;
+    width: 400px;
+    border: 1px solid black;
+    border: none;
+    background-color:#01A34D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 14px;
+
+}
+
+.confirmation-container h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.confirmation-container h1 {
+  font-size: 40px;
+  margin: 20px 0;
+  color:white;
+}
+.confirmation-container p{
+    font-size: 20px;
+}
+
+.pay-btn {
+  padding: 12px 30px;
+  background-color: #007bff;
+  border: none;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background-color: #0056b3;
+} 
+.tickmark{
+    margin-bottom: 15px;
+    border-radius: 50%;
+}
+
+@media(max-width:768px){
+  .confirmation-container{
+    height: 300px;
+    width: 300px;
+    margin-bottom: 60px;
+  }
+  .confirmation-container h2{
+    font-size: 30px;
+  }
+  .confirmation-container h1{
+    font-size: 30px;
+  }
+  .confirmation-container p{
+    font-size: 15px;
+  }
+  .pay-btn{
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  .tickmark{
+    width: 30px;
+    height: 20px;
+    border-radius: 50%;
+  }
+}
+
+

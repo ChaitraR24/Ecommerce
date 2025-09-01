@@ -1,0 +1,135 @@
+.all-products{
+    width: 95%;
+    margin: 20px auto;
+    color: #333;
+}
+.all-products h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1E1E2F;
+}
+.allproduct-format-main {
+  display: grid;
+  grid-template-columns: 80px 2fr 1fr 1fr 1fr 2fr 2fr 50px;
+  gap: 10px;
+  padding: 10px 15px;
+  background-color: #f0f0f0;
+  font-weight: bold;
+  border-radius: 8px;
+  align-items: center;
+
+}
+.allproducts-list{
+    margin-top: 10px;
+}
+
+.listproduct-format-main{
+    display: grid;
+    grid-template-columns: 80px 2fr 1fr 1fr 1fr 2fr 2fr 50px;
+    gap: 10px;
+    padding: 10px 15px;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    transition: background 0.2s ease-in-out;
+
+}
+.allproduct-format-main:hover{
+    background: #f9f9f9;
+}
+.listproduct-product-icon {
+ width: 60px;
+ height: 60px;
+ object-fit: cover;
+ border-radius: 6px;
+}
+.listproduct-removeicon{
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.listproduct-removeicon:hover {
+    transform: scale(1.2);
+}
+.pid{
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+/* @media screen and (max-width:900px){
+    .allproduct-format-main,
+    .listproduct-format-main{
+    grid-template-columns: 60px 1.5fr 1fr 1fr 1fr 1.5fr 1.5fr 40px;
+    font-size: 14px;
+    }
+.listproduct-product-icon{
+    width: 50px;
+    height: 50px;
+}
+}
+@media (max-width:768px) {
+    .allproduct-format-main,
+    .listproduct-format-main{
+        grid-template-columns:50px 1fr 1fr 1fr 1fr 1fr 1fr 30px;
+         font-size: 10px;
+         gap: 5px;
+    }
+    .listproduct-product-icon{
+        width: 40px;
+        height: 40px;
+        font-size: 8px;
+    }
+    
+} */
+
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .allproduct-format-main,
+  .listproduct-format-main {
+    grid-template-columns: 60px 2fr 1fr 1fr 50px; /* Image | Title | Old Price | New Price | ID */
+    gap: 8px;
+    padding: 10px;
+    font-size: 14px;
+    align-items: center;
+  }
+
+  .listproduct-product-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .product-title {
+    font-weight: bold;
+    font-size: 14px;
+  }
+
+  .old-price {
+    font-size: 13px;
+    text-decoration: line-through;
+    color: #888;
+  }
+
+  .new-price {
+    font-size: 13px;
+    font-weight: bold;
+    color: #27ae60;
+  }
+
+  .product-id {
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+  }
+
+  /* Hide other columns (category, description, features) */
+  .category,
+  .short-description,
+  .features {
+    display: none;
+  }
+}
